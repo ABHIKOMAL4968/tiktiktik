@@ -1,0 +1,10 @@
+{
+  "name": "TimeCraft Pro",
+  "short_name": "TimeCraft",
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#00f2ff",
+  "background_color": "#000000",
+  "description": "Next-level Neon Stopwatch & Timer with milliseconds, PWA, sounds, haptics, gestures.",
+  "icons": []
+}

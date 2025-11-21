@@ -1,0 +1,63 @@
+⏱️ Precision Stopwatch & Timer
+High-accuracy timekeeping for the web — built with zero-drift performance.
+
+A dual-engine Stopwatch + Countdown Timer crafted for precision, responsiveness, and modern UX.
+Includes millisecond-accurate tracking, smooth animations, and a refined interface designed for real-world tasks.
+
+⚡ Core Capabilities
+Stopwatch Engine
+
+Millisecond-level accuracy
+
+Start • Pause • Resume • Reset
+
+Lap memory stack
+
+Zero time drift (real-time delta calculation)
+
+Timer Engine
+
+Custom duration (HH:MM:SS:MS)
+
+Accurate millisecond countdown
+
+Pause / Resume / Reset
+
+Smart auto-stop at zero
+
+UX / UI
+
+Responsive layout for all devices
+
+Motion-enhanced controls
+
+Minimal, lightweight, intuitive design
+
+Pure HTML/CSS/JS — no libraries, no bloat
+
+🧠 Why It’s Different
+
+This project avoids the classic JS timing problems
+(setInterval drift, loop jitter, frame delays).
+It uses timestamp-based correction, meaning:
+
+✔ Always accurate
+✔ No cumulative errors
+✔ Perfect for long sessions
+
+🏗️ Tech Stack
+
+HTML5 (semantic layout)
+
+CSS3 (flexbox, responsive, interactive UI)
+
+JavaScript (high-precision time engine)
+
+No frameworks. No dependencies. 100% hand-built.
+
+📂 Project Structure
+/project
+│── index.html       # UI layout
+│── style.css        # Styling + responsive design
+│── script.js        # Stopwatch + Timer logic
+│── README.md

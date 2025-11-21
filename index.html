@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TimeCraft Pro</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>TimeCraft Pro</h1>
+            <button id="themeToggle" class="theme-btn">🌙</button>
+        </header>
+
+        <div class="mode-switch">
+            <button id="stopwatchTab" class="mode-btn active">Stopwatch</button>
+            <button id="timerTab" class="mode-btn">Timer</button>
+        </div>
+
+        <div class="circle">
+            <svg width="260" height="260">
+                <circle cx="130" cy="130" r="120" class="base"></circle>
+                <circle id="progress" cx="130" cy="130" r="120" class="progress"></circle>
+            </svg>
+            <div id="display" class="display">00:00:00.000</div>
+        </div>
+
+        <div class="controls">
+            <button class="control" id="start">Start</button>
+            <button class="control" id="pause">Pause</button>
+            <button class="control" id="reset">Reset</button>
+            <button class="control" id="lap">Lap</button>
+        </div>
+
+        <div id="timerInput" class="timer-input">
+            <input id="min" type="number" placeholder="Min" min="0" />
+            <input id="sec" type="number" placeholder="Sec" min="0" />
+            <input id="ms" type="number" placeholder="ms" min="0" max="999" />
+            <button id="setTimer" class="control">Set</button>
+        </div>
+
+        <div id="laps" class="laps"></div>
+    </div>
+
+    <audio id="alarm" src="alarm.mp3" preload="auto"></audio>
+    <audio id="beep" src="beep.mp3" preload="auto"></audio>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,126 @@
+:root {
+    --bg: #0d0d0d;
+    --text: #ffffff;
+    --accent: #00f2ff;
+    --glass: rgba(255, 255, 255, 0.06);
+}
+
+.light {
+    --bg: #ffffff;
+    --text: #000000;
+    --accent: #0077ff;
+    --glass: rgba(0, 0, 0, 0.06);
+}
+
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.25s;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.theme-btn {
+    background: var(--glass);
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.mode-switch {
+    margin: 20px 0;
+}
+
+.mode-btn {
+    background: var(--glass);
+    padding: 12px 22px;
+    border-radius: 10px;
+    color: var(--text);
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.mode-btn.active {
+    background: var(--accent);
+    color: black;
+}
+
+.circle {
+    position: relative;
+    width: 260px;
+    margin: auto;
+}
+
+.base {
+    stroke: #0ff3;
+    stroke-width: 4;
+    fill: none;
+}
+
+.progress {
+    stroke: var(--accent);
+    stroke-width: 5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 753;
+    stroke-dashoffset: 753;
+    transform: rotate(-90deg);
+    transform-origin: center;
+}
+
+.display {
+    position: absolute;
+    top: 95px;
+    width: 100%;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.controls .control {
+    background: var(--accent);
+    border: none;
+    margin: 8px;
+    padding: 12px 22px;
+    font-size: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #000;
+}
+
+.timer-input {
+    display: none;
+    margin-top: 15px;
+}
+
+.timer-input input {
+    width: 70px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    border: 1px solid var(--accent);
+    background: var(--glass);
+    color: var(--text);
+}
+
+.laps {
+    margin-top: 20px;
+    font-size: 14px;
+    max-height: 180px;
+    overflow-y: auto;
+}
